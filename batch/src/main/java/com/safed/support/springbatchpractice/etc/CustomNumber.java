@@ -15,4 +15,5 @@ public class CustomNumber {
     public String toString() {
         return Integer.valueOf(this.value).toString();
     }
+
 }

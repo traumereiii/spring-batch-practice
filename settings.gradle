@@ -1,1 +1,5 @@
 rootProject.name = 'spring-batch-practice'
+
+
+include 'web'
+include 'batch'
