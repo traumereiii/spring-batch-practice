@@ -11,12 +11,17 @@ public class SimpleStepListener implements StepExecutionListener {
 
     @Override
     public void beforeStep(StepExecution stepExecution) {
-        log.info("beforeStep");
+        log.info("beforeStep: parameters = [{}]", stepExecution.getJobParameters());
+        stepExecution.getExecutionContext().put("total", 0);
+        stepExecution.getExecutionContext().put("read", 0);
+        stepExecution.getExecutionContext().put("process", 0);
+        stepExecution.getExecutionContext().put("write", 0);
     }
 
     @Override
     public @Nullable ExitStatus afterStep(StepExecution stepExecution) {
-        log.info("afterStep");
+        log.info("afterStep: parmeters = [{}]", stepExecution.getJobParameters());
+
         return ExitStatus.COMPLETED;
     }
 

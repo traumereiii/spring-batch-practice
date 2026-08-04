@@ -1,16 +1,29 @@
 package com.safed.support.springbatchpractice.core;
 
+import lombok.extern.slf4j.Slf4j;
 import org.jspecify.annotations.Nullable;
+import org.springframework.batch.core.configuration.annotation.StepScope;
 import org.springframework.batch.infrastructure.item.ItemReader;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+@Slf4j
+@StepScope
+@Component
 public class SimpleItemReader implements ItemReader<Integer> {
 
     private final List<Integer> LIST;
 
-    public SimpleItemReader() {
+
+
+    public SimpleItemReader(@Value("#{jobParameters['value']}") String value,
+                            @Value("#{jobParameters['localDate']}") LocalDate localDate) {
+
+        log.info("parameters: [{}, {}]", value, localDate);
 
         this.LIST = new ArrayList<>();
         this.LIST.add(0);
