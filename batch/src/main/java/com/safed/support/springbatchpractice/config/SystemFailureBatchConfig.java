@@ -30,7 +30,7 @@ import java.util.Map;
 
 @Slf4j
 @RequiredArgsConstructor
-@Configuration
+//@Configuration
 public class SystemFailureBatchConfig {
 
     private final JobRepository jobRepository;
