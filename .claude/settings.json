@@ -1,0 +1,30 @@
+{
+  "plansDirectory": "./.claude/plans/",
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write"
+    ],
+    "deny": [
+      "Bash(rm *)",
+      "Bash(git reset --hard)",
+      "Bash(git push --force *)",
+      "PowerShell(rm *)",
+      "PowerShell(git reset --hard)",
+      "PowerShell(git push --force *)"
+    ]
+  },
+  "model": "opusplan",
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "context7"
+  ],
+  "teammateMode": "auto",
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
+    "ENABLE_TOOL_SEARCH": "true"
+  }
+}

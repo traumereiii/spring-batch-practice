@@ -1,1 +1,33 @@
-spring.application.name=web
+server:
+  port: 28080
+
+spring:
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:23306/batch
+    username: root
+    password: batch
+
+  jpa:
+    open-in-view: false
+
+    hibernate:
+      ddl-auto: validate
+      dialect:
+
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+        highlight_sql: true
+        default_batch_fetch_size: 100
+        jdbc:
+          batch_size: 50
+          time_zone: Asia/Seoul
+        order_inserts: true
+        order_updates: true
+
+  sql:
+    init:
+      mode: never
