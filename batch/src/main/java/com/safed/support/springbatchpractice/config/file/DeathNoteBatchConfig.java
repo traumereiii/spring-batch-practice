@@ -1,4 +1,4 @@
-package com.safed.support.springbatchpractice.config;
+package com.safed.support.springbatchpractice.config.file;
 
 import com.safed.support.springbatchpractice.dto.DeathNote;
 import lombok.RequiredArgsConstructor;
@@ -9,7 +9,6 @@ import org.springframework.batch.core.job.builder.JobBuilder;
 import org.springframework.batch.core.repository.JobRepository;
 import org.springframework.batch.core.step.Step;
 import org.springframework.batch.core.step.builder.StepBuilder;
-import org.springframework.batch.core.step.tasklet.SystemCommandTasklet;
 import org.springframework.batch.infrastructure.item.file.FlatFileItemWriter;
 import org.springframework.batch.infrastructure.item.file.MultiResourceItemWriter;
 import org.springframework.batch.infrastructure.item.file.builder.FlatFileItemWriterBuilder;
@@ -17,10 +16,8 @@ import org.springframework.batch.infrastructure.item.file.builder.MultiResourceI
 import org.springframework.batch.infrastructure.item.file.transform.RecordFieldExtractor;
 import org.springframework.batch.infrastructure.item.support.ListItemReader;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 import org.springframework.core.io.FileSystemResource;
 
-import java.nio.file.FileSystem;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
@@ -28,7 +25,7 @@ import java.util.List;
 
 @Slf4j
 @RequiredArgsConstructor
-@Configuration
+// @Configuration
 public class DeathNoteBatchConfig {
 
     private final JobRepository jobRepository;

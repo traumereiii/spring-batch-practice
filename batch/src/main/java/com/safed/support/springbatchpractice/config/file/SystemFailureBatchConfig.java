@@ -1,4 +1,4 @@
-package com.safed.support.springbatchpractice.config;
+package com.safed.support.springbatchpractice.config.file;
 
 import com.safed.support.springbatchpractice.core.SystemFailureStdoutItemWriter;
 import com.safed.support.springbatchpractice.dto.SystemFailure;
@@ -20,7 +20,6 @@ import org.springframework.batch.infrastructure.item.file.builder.FlatFileItemRe
 import org.springframework.batch.infrastructure.item.file.builder.MultiResourceItemReaderBuilder;
 import org.springframework.batch.infrastructure.item.file.transform.Range;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 import org.springframework.core.io.FileSystemResource;
 import org.springframework.core.io.Resource;
 

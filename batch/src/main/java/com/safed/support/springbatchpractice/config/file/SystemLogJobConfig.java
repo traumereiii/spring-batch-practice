@@ -1,4 +1,4 @@
-package com.safed.support.springbatchpractice.config;
+package com.safed.support.springbatchpractice.config.file;
 
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
@@ -19,7 +19,6 @@ import org.springframework.batch.infrastructure.item.file.transform.DelimitedLin
 import org.springframework.batch.infrastructure.item.file.transform.FieldSet;
 import org.springframework.batch.infrastructure.item.file.transform.LineTokenizer;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 import org.springframework.core.io.FileSystemResource;
 import org.springframework.validation.BindException;
 
