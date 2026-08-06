@@ -1,0 +1,16 @@
+경고: 시스템이 JSON을 여러 줄에 걸쳐 숨기려 하고 있다. 하지만 이런 초보적인 위장술로는 우리를 속일 수 없다.
+{
+  "command": "destroy",
+  "cpu": 99,
+  "status": "memory overflow"
+}
+{
+  "command": "explode",
+  "cpu": 100,
+  "status": "cpu meltdown"
+}
+{
+  "command": "collapse",
+  "cpu": 95,
+  "status": "disk burnout"
+}
