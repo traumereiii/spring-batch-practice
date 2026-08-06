@@ -9,7 +9,9 @@ public class SimpleJobListener implements JobExecutionListener {
 
     @Override
     public void beforeJob(JobExecution jobExecution) {
+
         log.info("beforeJob");
+
     }
 
     @Override
